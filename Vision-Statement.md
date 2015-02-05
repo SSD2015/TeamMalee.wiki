@@ -38,3 +38,11 @@ The Instructor want to voter in exceed camp can vote project by mobile phone.The
 * Design UI don’t have many  function and simple.Have page “How to use”It help user understand easily.
 * User can charge score of vote or popular vote before time up.
 * It’s can run without install and can run in web browser.
+
+##Mock-up
+![](https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/Login.png)
+![](https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/List.png)
+![](https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/Menu.png)
+![](https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/projectPage.png)
+![](https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/Ranking.png)
+![](https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/EditPage.png)
