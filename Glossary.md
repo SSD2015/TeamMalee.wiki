@@ -9,7 +9,7 @@ User who can edit description and add photo to their page.This user have only 1 
 User who can organize program(Add new account,set time duration,Edit information, delete or add project).              
 
 **Score**      
-Is a point for give to type of vote.             
+It's point for give to type of vote.             
 
 **Rate**     
 It’s point for know this program good or bad.It’s calculate from score.          
