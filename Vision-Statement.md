@@ -40,9 +40,7 @@ The Instructor want to voter in exceed camp can vote project by mobile phone.The
 * It’s can run without install and can run in web browser.
 
 ##Mock-up
-![](https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/Login.png)
-![](https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/List.png)
-![](https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/Menu.png)
-![](https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/projectPage.png)
-![](https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/Ranking.png)
-![](https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/EditPage.png)
+[[ https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/mock1.png | height = 800px ]]
+[[ https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/Mock2.png | height = 800px ]]
+[[ https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/Mock3.png | height = 800px ]]
+
