@@ -1,6 +1,6 @@
 #Vision Statement
 ##Who is the Customer
-Instructor,Students,Visitor in exceed camp
+Instructor, Students, Visitor in exceed camp
 ##What is their need
 The Instructor want to voter in exceed camp can vote project by mobile phone.They can know who is the best in exeed camp.
 
