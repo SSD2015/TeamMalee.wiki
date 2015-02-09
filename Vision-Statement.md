@@ -1,7 +1,7 @@
 #Vision Statement
-##WHO IS CUSTOMER?
+##Who is customer?
 Instructor, Students, Visitor in exceed camp
-##WHAT IS THE NEED?
+##What is the need?
 The Instructor want to voter in exceed camp can vote project by mobile phone.They can know who is the best in exeed camp.
 
 * It’s Mobile App but it can use Computer or laptop as well.
@@ -26,7 +26,7 @@ The Instructor want to voter in exceed camp can vote project by mobile phone.The
 * Have group admin to edit own description(photo,detail).
 * Easy to charge anything in app.
 
-##VISION
+##Vision
 * This application use web framework, it’s easy way to write server, secure, run in web browser and easy to build in android or ios.
 * Only group admin can edit their description and add photo, this can help group admin user can charge any description that him/her want in anytime.
 * User give Score to type of vote(Beautiful,Interest,Design),when user give score to all type of vote,application will generate rate for each group.
@@ -39,7 +39,7 @@ The Instructor want to voter in exceed camp can vote project by mobile phone.The
 * User can charge score of vote or popular vote before time up.
 * It’s can run without install and can run in web browser.
 
-##MOCK-UP
+##Mock-up
 [[ https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/mock1.png | height = 800px ]]
 [[ https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/Mock2.png | height = 800px ]]
 [[ https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/Mock3.png | height = 800px ]]
