@@ -1,4 +1,3 @@
-#Vision Statement
 ##Who is customer?
 Instructor, Students, Visitors in Exceed camp
 ##What is the need?
