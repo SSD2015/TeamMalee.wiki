@@ -12,14 +12,14 @@ So, we will solve these problems by creating a web application.
 ##What is it?
 
 Our product is web application that let the participants use their mobile device vote projects in the camp.
-Its features are listed below ::
+Its features are listed below
 * User-friendly interface.
 * Can be used in any OS.
-* Users can use this application wherever they have local internet connection ( no need to stick in the same location to vote ).
+* Users can use this application wherever they have local internet connection (no need to stick in the same location to vote).
 * Every users have their own account, use to identify who you are.
 * The project owner can easily manage their project description.
 * Administration page for admin to manage back ends.
-* Unlock to vote ( more information in the product uniqueness ).
+* Unlock to vote (more information in the product uniqueness).
 * Precise vote result.
 
 ##How is this product unique?
