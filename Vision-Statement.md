@@ -26,6 +26,4 @@ Its features are listed below
 * To vote, voter need to visit the booth and try the project in order to acquire the code to unlock voting system of that booth. This solve the problem that some participants vote without going around.
 
 ##Mock-up
-[[ https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/mock1.png | height = 800px ]]
-[[ https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/Mock2.png | height = 800px ]]
-[[ https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow/blob/master/images/Mock3.png | height = 800px ]]
+[[ https://github.com/SSD2015/TeamMalee/blob/master/images/mock%20up.png?raw=true | height = 800px ]]
