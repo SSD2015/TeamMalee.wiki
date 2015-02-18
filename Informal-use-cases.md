@@ -70,4 +70,4 @@
 * Administrator page go to new project page.
 * Administrator page create a new project.
 * Write the name and detail of project.
-* Then, administrator page confirm data.
+* Administrator page confirm data.
