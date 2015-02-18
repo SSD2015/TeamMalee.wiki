@@ -47,7 +47,7 @@ The purpose of this document is to collect, analyze, and define high-level needs
   </tr>
   <tr>
     <th>Our product</th>
-    <td>Fits to eXceed camp not only place(map) but also easy to use.</td>
+    <td>Fits to Exceed camp not only place(map) but also easy to use.</td>
   </tr>
 </table>
 
