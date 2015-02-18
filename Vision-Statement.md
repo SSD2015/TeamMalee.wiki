@@ -65,3 +65,30 @@ The purpose of this document is to collect, analyze, and define high-level needs
 | Professor | Teacher who join Exceed camp |  | 
 | Admin | Staff in Exceed camp  |  | 
 | Camper | participants in eXceed camp | | 
+
+
+##Product Overview
+###Product Perspective
+This product is independent and totally self-contained. It will present a user interface through a web browser.
+
+###Assumptions and dependencies
+Voter has a mobile device that can connect to the local network.
+The server can be set up at the camp.
+
+
+##Product features
+Identifying System
+* Voter shall provide a valid ID and password for entry to the system.
+Edit project information
+* Administrator and project manager can edit the information of their project.
+Unlock to vote
+* The system shall allow the voter to vote when himself/herself fill in the correct voting password.
+View the result
+* The system shall enable a administrator to view vote result before the time limit is exceeded.
+View the time limit
+* The system shall enable a voter to view a time limit for voting.
+Delete, add, view, user information
+* The system shall enable a administrator to add, delete, view user information.
+
+
+##Other Product Requirements
