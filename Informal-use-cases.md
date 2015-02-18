@@ -3,7 +3,7 @@
 **Primary Actor** : Voter                                              
 **Precondition** : Voter already received the password of that project.                        
 **Basic Action**                           
-* Voter login to their account.
+* Voter log into their account.
 * After login, voter will see list of projects in exceed camp.
 * Voter select project, which they want to vote.
 * Voter click/push vote button.
@@ -15,7 +15,7 @@
 **Primary Actor** : Voter                          
 **Precondition** : Voter want to change score.                                 
 **Basic Action**                                 
-* Voter login to their account.
+* Voter log into their account.
 * Select group, which they want to change score.
 * Change score.
 * Press confirm.
@@ -26,48 +26,57 @@
 **Primary Actor** : Project manager                            
 **Precondition** : Project manager have a permission to edit the project.                           
 **Basic Action**                          
-* Project manager login their account.
+* Project manager log into their account.
 * Project manager select their group from list of project.
 * System show edit button for only project manager.
 * Project manager click edit button to edit page.
 * Project manager write description and add photo of project.
 * After finalized all of thing, confirm data.
 
-###UC4 : Set vote time duration
-**Primary Actor** : Administrator page                            
-**Precondition** : Administrator page ready to start vote or set time.                              
+###UC4 : Set vote time limit
+**Primary Actor** : Administrator                        
+**Precondition** : Administrator is ready to start voting system or set the time.                              
 **Basic Action**                                          
-* Administrator page login to system.
-* Administrator page select set time duration page.
-* Administrator page set count time.
-* Administrator page confirm time.
-* System show duration time.
+* Administrator log into the system.
+* Administrator navigate to administrator page.
+* Administrator fill in new time limit.
+* Administrator confirm the time limit.
+* System change the time limit.
 
-###UC5 : Administrator page add new user account
-**Primary Actor** : Administrator page                                             
+###UC5 : Administrator add new user account
+**Primary Actor** : Administrator                                            
 **Precondition** : Voter don’t have account.                                     
 **Basic Action**                                             
-* Administrator page login to system.
-* Administrator page click to add new user page.
-* Administrator page set new ID, password and type of user to system.
-* System check ID and password that can use or not and result is show on the screen.
-* Administrator page give a new ID to voter.
+* Administrator log into the system.
+* Administrator navigate to administrator page.
+* Administrator set new ID, password and type of user to system.
+* System check ID and password that can use or not and show the result on the screen.
+* Administrator give a new ID to voter.
 
 ###UC6 : View voting result
-**Primary Actor** :  Administrator page                                   
-**Precondition** : Administrator page want to see the result of voting.                         
+**Primary Actor** :  Administrator                                
+**Precondition** : Administrator want to see the result of voting.                         
 **Basic Action**                         
-* Administrator page login to system.
-* Administrator page go to result page.
+* Administrator log into the system.
+* Administrator go to result page.
 * System show result of vote in real time.
 
 
 ###UC7 : Add new project
-**Primary Actor** :  Administrator page                                               
-**Precondition** : Administrator page ready to create project.                                 
+**Primary Actor** :  Administrator                                            
+**Precondition** : Administrator want to create project.                                 
 **Basic Action**                                   
-* Administrator page login to system.
-* Administrator page go to new project page.
-* Administrator page create a new project.
+* Administrator log into the system.
+* Administrator go to new project page.
+* Administrator create a new project.
 * Write the name and detail of project.
 * Administrator page confirm data.
+
+
+###UC7 : Login
+**Primary Actor** :  Voter                                               
+**Precondition** : Voter already has an account.                                 
+**Basic Action**                                   
+* Voter open up a application page.
+* Voter fill in an ID and a password.
+* Voter click "Login" button.
