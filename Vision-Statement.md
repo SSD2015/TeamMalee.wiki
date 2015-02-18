@@ -1,3 +1,24 @@
 ##Introduction
 The purpose of this document is to collect, analyze, and define high-level needs and features of the voting application for the Exceed camp. It focuses on the capabilities needed by the stakeholders, and the target users, and why these needs exist. The details of how the voting application fulfils these needs are detailed in the use-case and supplementary specifications.
 
+##Positioning
+###Problem Statement
+
+<table>
+  <tr>
+   <th>The problem of</th>
+    <td>Inconvenient of voting due to the computer that have a small amount and also can not be moved</td>
+  </tr>
+  <tr>
+    <th>affects</th>
+    <td>Instructor, Students, Visitors in Exceed camp</td>
+  </tr>
+  <tr>
+    <th>the impact of which is</th>
+    <td>Voters have to line up in order to vote, so it chaotic and take lots of time.</td>
+  </tr>
+   <tr>
+    <th>a successful solution would be</th>
+    <td>Voters can vote from anywhere in camp by using their devices.</td>
+  </tr>
+</table>
