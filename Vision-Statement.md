@@ -10,15 +10,15 @@ The purpose of this document is to collect, analyze, and define high-level needs
     <td>Inconvenient of voting due to the computer that have a small amount and also can not be moved.</td>
   </tr>
   <tr>
-    <th>affects</th>
+    <th>Affects</th>
     <td>Instructor, Students, Visitors in Exceed camp</td>
   </tr>
   <tr>
-    <th>the impact of which is</th>
+    <th>The impact of which is</th>
     <td>Voters have to line up in order to vote, so it chaotic and take lots of time.</td>
   </tr>
    <tr>
-    <th>a successful solution would be</th>
+    <th>A successful solution would be</th>
     <td>Voters can vote from anywhere in camp by using their devices.</td>
   </tr>
 </table>
