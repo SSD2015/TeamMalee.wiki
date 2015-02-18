@@ -24,6 +24,3 @@ Its features are listed below
 
 ##How is this product unique?
 * To vote, voter need to visit the booth and try the project in order to acquire the code to unlock voting system of that booth. This solve the problem that some participants vote without going around.
-
-##Mock-up
-[[ https://github.com/SSD2015/TeamMalee/blob/master/images/mock%20up.png ]]
