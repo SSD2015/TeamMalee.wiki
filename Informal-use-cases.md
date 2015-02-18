@@ -1,75 +1,72 @@
 # Use cases
-## UC1 : Give Score
-**Primary Actor : Voter**    
-**Basic Action**      
-* Voter login their account.        
-* After login,voter will see list of project in exceed camp.    
-* Voter select group, that they want to give score to group.     
-* Voter give score to all type of score for project.    
-* press submit button.           
-
-## UC2 : Give Rate
-**Primary Actor : Voter**    
+### UC1 : Vote             
+**Primary Actor** : Voter       
+**Precondition** : Voter already received the password of that project.             
 **Basic Action**
-* Voter login their account ID and Password from Admin.
-* After login,voter will see list of project in exceed camp and all rate that generate before.
-* Voter can prepare rate group and select only one group for popular vote.
+* Voter login to their account.
+* After login, voter will see list of projects in exceed camp.
+* Voter select project, which they want to vote.
+* Voter click/push vote button.
+* Voter enter a password of that project. In order to unlock the voting system.
+* Voter vote in every categories for that project and then confirm the score.
 
-## UC3 : Change Score
-**Primary Actor : Voter**    
+### UC2 : Change voting score       
+**Primary Actor** : Voter            
+**Precondition** : Voter want to change score.                
 **Basic Action**
-* Voter login their account ID and Password from Admin.
-* Select group,that they want to charge score.
-* Charge score that do you want it.
-* Press Confirm Score.
+* Voter login to their account.
+* Select group, which they want to change score.
+* Change score.
+* Press confirm.
+* System update data and represent the result.
 
-## UC4 : Change Popular Vote
-**Primary Actor : Voter**     
+
+##UC3 : Edit group description and photo          
+**Primary Actor** : Project manager          
+**Precondition** : Project manager have a permission to edit the project.          
 **Basic Action**
-* Voter login their account ID and Password from Admin.
-* Select group,that they want to charge score.
-* Then set new project to popular vote and old popular vote will appear.
+* Project manager login their account.
+* Project manager Select their group from list of project.
+* System show edit button for only project manager.
+* Project manager click button to edit page
+* Project manager write description and add photo of project.
+* After finalized all of thing, confirm data.
 
-## UC5 : Edit group description and photo
-**Primary Actor : Group Admin**    
-**Basic Action**
-* Group admin login their account ID and Password of group admin from Admin.
-* Group admin write description and add photo of project.
-* Then submit description and photo to project.
-
-## UC6 : Set vote time duration
-**Primary Actor : Admin**      
+### UC4 : Set vote time duration
+**Primary Actor** : Administrator page        
+**Precondition** : Administrator page ready to start vote or set time.          
 **Basic Action** 
-* Admin login to system.
-* Go to select set time page.
-* set count time that do you want to set.
+* Administrator page login to system.
+* Administrator page select set time duration page.
+* Administrator page set count time.
+* Administrator page confirm time.
+* System show duration time.
 
-## UC7 : Admin add new user Account
-**Primary Actor : Admin**     
+### UC5 : Administrator page add new user account
+**Primary Actor** : Administrator page            
+**Precondition** : Voter don’t have account.           
 **Basic Action** 
-* Admin login to system.
-* Go to add new user page
-* Set new id ,password and type of user to system.
-* System will check ID and password that can use or not.
+* Administrator page login to system.
+* Administrator page click to add new user page
+* Administrator page set new id , password and type of user to system.
+* System check ID and password that can use or not and result is show in the screen.
+* Administrator page give new ID to voter.
 
-## UC8 : View result
-**Primary Actor :  Voter**     
+###UC6 : View voting result
+**Primary Actor** :  Administrator page             
+**Precondition** : Administrator page want to see result of voting.         
 **Basic Action**
-* When time up, Result page can view by voter.
-* Voter view popular vote.
-* Voter select project thai want to view project.
+* Administrator page login to system.
+* Administrator page go to result page
+* System show result of vote in real time.
 
-## UC9 : Add new project
-**Primary Actor :  Admin**     
+
+###UC7 : Add new project
+**Primary Actor** :  Administrator page          
+**Precondition** : Administrator page ready to create project.       
 **Basic Action** 
-* Admin login to system.
-* Select New project page.
-* Add name and detail of project.
-
-## UC10 : Comments 
-**Primary Actor : Voter**       
-**Basic Action**
-* Voter login their account by ID and Password from Admin.
-* After login,voter will see list of project in exceed camp.
-* Voter select group, that they want to write comment to group.
-* Comment in comment blog and press submit.
+* Administrator page login to system.
+* Administrator page go to new project page.
+* Administrator page create A new project.
+* Write name and detail of project.
+* Then, administrator page confirm data.
