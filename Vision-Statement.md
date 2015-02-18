@@ -31,23 +31,23 @@ The purpose of this document is to collect, analyze, and define high-level needs
   </tr>
   <tr>
     <th>Who</th>
-    <td>wants to vote without lining up.</td>
+    <td>Wants to vote without lining up.</td>
   </tr>
   <tr>
     <th>The Exceed vote</th>
-    <td>is a mobile web application.</td>
+    <td>Is a mobile web application.</td>
   </tr>
   <tr>
     <th>That</th>
-    <td>offer the new way to vote.</td>
+    <td>Offer the new way to vote.</td>
   </tr>
   <tr>
     <th>Unlike</th>
-    <td>the existing outdated voting system.</td>
+    <td>The existing outdated voting system.</td>
   </tr>
   <tr>
     <th>Our product</th>
-    <td>fits to eXceed camp not only place(map) but also easy to use.</td>
+    <td>Fits to eXceed camp not only place(map) but also easy to use.</td>
   </tr>
 </table>
 
@@ -56,15 +56,15 @@ The purpose of this document is to collect, analyze, and define high-level needs
 | Name | Description | Responsibilities |
 | ---------- |:-------:| :--------------:| 
 | Organizer | Teachers and staffs in Exceed camp |  | 
-| Participant | student in Exceed camp  |  | 
-| Visitor | guest in Exceed camp | | 
+| Participant | Student in Exceed camp  |  | 
+| Visitor | Guest in Exceed camp | | 
 
 ###User summary
 | Name | Description | Stakeholder |
 | ---------- |:-------:| :--------------:| 
 | Professor | Teacher who join Exceed camp |  | 
 | Admin | Staff in Exceed camp  |  | 
-| Camper | participants in Exceed camp | | 
+| Camper | Participants in Exceed camp | | 
 
 
 ##Product Overview
