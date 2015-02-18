@@ -39,11 +39,11 @@ The purpose of this document is to collect, analyze, and define high-level needs
   </tr>
   <tr>
     <th>That</th>
-    <td></td>
+    <td>let the participants use their devices vote projects from anywhere in the camp</td>
   </tr>
   <tr>
     <th>Unlike</th>
-    <td>The existing outdated voting system</td>
+    <td>the existing outdated voting system</td>
   </tr>
   <tr>
     <th>Our product</th>
