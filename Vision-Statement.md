@@ -43,7 +43,7 @@ The purpose of this document is to collect, analyze, and define high-level needs
   </tr>
   <tr>
     <th>Unlike</th>
-    <td></td>
+    <td>The existing outdated voting system</td>
   </tr>
   <tr>
     <th>Our product</th>
