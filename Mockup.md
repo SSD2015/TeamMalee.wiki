@@ -1,5 +1,5 @@
 ##Overview
-[[ https://github.com/SSD2015/TeamMalee/blob/master/images/all.jpg ]]
+[[ https://github.com/SSD2015/TeamMalee/blob/master/images/overview.jpg ]]
 
 ##Log in
 [[ https://github.com/SSD2015/TeamMalee/blob/master/images/log%20in.jpg ]]
