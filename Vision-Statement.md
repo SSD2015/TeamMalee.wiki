@@ -79,14 +79,19 @@ The server can be set up at the camp.
 ##Product features
 Identifying System
 * Voter shall provide a valid ID and password for entry to the system.
+
 Edit project information
 * Administrator and project manager can edit the information of their project.
+
 Unlock to vote
 * The system shall allow the voter to vote when himself/herself fill in the correct voting password.
+
 View the result
 * The system shall enable a administrator to view vote result before the time limit is exceeded.
+
 View the time limit
 * The system shall enable a voter to view a time limit for voting.
+
 Delete, add, view, user information
 * The system shall enable a administrator to add, delete, view user information.
 
