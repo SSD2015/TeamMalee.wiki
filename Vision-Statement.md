@@ -7,7 +7,7 @@ The purpose of this document is to collect, analyze, and define high-level needs
 <table>
   <tr>
    <th>The problem of</th>
-    <td>Inconvenient of voting due to the computer that have a small amount and also can not be moved</td>
+    <td>Inconvenient of voting due to the computer that have a small amount and also can not be moved.</td>
   </tr>
   <tr>
     <th>affects</th>
@@ -27,27 +27,27 @@ The purpose of this document is to collect, analyze, and define high-level needs
 <table>
   <tr>
    <th>For</th>
-    <td>Professor</td>
+    <td>Professor and participants in eXceed camp.</td>
   </tr>
   <tr>
     <th>Who</th>
-    <td>for the participants in exceed camp who want to vote</td>
+    <td>wants to vote without lining up.</td>
   </tr>
   <tr>
     <th>The Exceed vote</th>
-    <td>is a mobile web application</td>
+    <td>is a mobile web application.</td>
   </tr>
   <tr>
     <th>That</th>
-    <td>let the participants use their devices vote projects from anywhere in the camp</td>
+    <td>offer the new way to vote.</td>
   </tr>
   <tr>
     <th>Unlike</th>
-    <td>the existing outdated voting system</td>
+    <td>the existing outdated voting system.</td>
   </tr>
   <tr>
     <th>Our product</th>
-    <td>fits to eXceed camp not only place(map) but also easy to use</td>
+    <td>fits to eXceed camp not only place(map) but also easy to use.</td>
   </tr>
 </table>
 
