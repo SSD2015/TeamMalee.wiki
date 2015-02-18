@@ -69,7 +69,8 @@ The purpose of this document is to collect, analyze, and define high-level needs
 
 ##Product Overview
 ###Product Perspective
-This product is a mobile web application. It will present a user interface through a web browser.
+This product is a mobile web application. It will present a user interface through a web browser by requesting a information from server side(using java web framework).
+
 
 ###Assumptions and dependencies
 Voter has a mobile device that can connect to the local network.
