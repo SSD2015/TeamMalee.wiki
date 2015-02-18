@@ -22,3 +22,31 @@ The purpose of this document is to collect, analyze, and define high-level needs
     <td>Voters can vote from anywhere in camp by using their devices.</td>
   </tr>
 </table>
+
+###Product Position Statement
+<table>
+  <tr>
+   <th>For</th>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <th>Who</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>The Exceed vote</th>
+    <td>is a mobile web application</td>
+  </tr>
+  <tr>
+    <th>That</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Unlike</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Our product</th>
+    <td>Voters have to line up in order to vote, so it chaotic and take lots of time.</td>
+  </tr>
+</table>
