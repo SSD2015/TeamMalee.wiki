@@ -1,5 +1,5 @@
 ##Introduction
-The purpose of this document is to collect, analyze, and define high-level needs and features of the voting application for the Exceed camp. It focuses on the capabilities needed by the stakeholders, and the target users, and why these needs exist. The details of how the voting application fulfils these needs are detailed in the use-case and supplementary specifications.
+The purpose of this document is to collect, analyze, and define high-level needs and features of the voting application for the Exceed camp. It focuses on the capabilities needed by the stakeholders, and the target users, and why these needs exist. The details of how the voting application fullfils these needs are detailed in the use-case and supplementary specifications.
 
 ##Positioning
 ###Problem Statement
@@ -27,7 +27,7 @@ The purpose of this document is to collect, analyze, and define high-level needs
 <table>
   <tr>
    <th>For</th>
-    <td>Professor and participants in eXceed camp.</td>
+    <td>Professor and participants in Exceed camp.</td>
   </tr>
   <tr>
     <th>Who</th>
@@ -57,19 +57,19 @@ The purpose of this document is to collect, analyze, and define high-level needs
 | ---------- |:-------:| :--------------:| 
 | Organizer | Teachers and staffs in Exceed camp |  | 
 | Participant | student in Exceed camp  |  | 
-| Visitor | guest in eXceed camp | | 
+| Visitor | guest in Exceed camp | | 
 
 ###User summary
 | Name | Description | Stakeholder |
 | ---------- |:-------:| :--------------:| 
 | Professor | Teacher who join Exceed camp |  | 
 | Admin | Staff in Exceed camp  |  | 
-| Camper | participants in eXceed camp | | 
+| Camper | participants in Exceed camp | | 
 
 
 ##Product Overview
 ###Product Perspective
-This product is independent and totally self-contained. It will present a user interface through a web browser.
+This product is a mobile web application. It will present a user interface through a web browser.
 
 ###Assumptions and dependencies
 Voter has a mobile device that can connect to the local network.
