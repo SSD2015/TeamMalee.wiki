@@ -47,6 +47,6 @@ The purpose of this document is to collect, analyze, and define high-level needs
   </tr>
   <tr>
     <th>Our product</th>
-    <td>Voters have to line up in order to vote, so it chaotic and take lots of time.</td>
+    <td></td>
   </tr>
 </table>
