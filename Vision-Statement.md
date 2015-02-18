@@ -31,7 +31,7 @@ The purpose of this document is to collect, analyze, and define high-level needs
   </tr>
   <tr>
     <th>Who</th>
-    <td></td>
+    <td>for the participants in exceed camp who want to vote</td>
   </tr>
   <tr>
     <th>The Exceed vote</th>
