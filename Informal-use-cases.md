@@ -73,7 +73,7 @@
 * Administrator page confirm data.
 
 
-###UC7 : Login
+###UC8 : Login
 **Primary Actor** :  Voter                                               
 **Precondition** : Voter already has an account.                                 
 **Basic Action**                                   
