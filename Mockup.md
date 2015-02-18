@@ -5,9 +5,7 @@
 [[ https://github.com/SSD2015/TeamMalee/blob/master/images/log%20in.jpg ]]
 
 ##Main
-Main page can be scrolled to select group
 [[ https://github.com/SSD2015/TeamMalee/blob/master/images/main1.jpg ]]
-and also anything else.
 [[ https://github.com/SSD2015/TeamMalee/blob/master/images/main2.jpg ]]
 
 ##Group description
