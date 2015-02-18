@@ -10,7 +10,7 @@
 * Voter enter a password of that project. In order to unlock the voting system.
 * Voter vote in every categories for that project and then confirm the score.
 
-
+ 
 ###UC2 : Change voting score
 **Primary Actor** : Voter                          
 **Precondition** : Voter want to change score.                                 
