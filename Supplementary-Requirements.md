@@ -18,4 +18,4 @@
 		
 ##Supportability
 * The server is easily set up at the camp.
-* The application support any web-browser, OS.
+* The application supports every web-browser.
