@@ -67,6 +67,7 @@ Number of voter is around 150 people. There is a countdown time (period time) in
 ###Product Perspective
 This product is a mobile web application. It will present a user interface through a web browser by requesting a information from server side(using java web framework).
 
+[[ https://github.com/SSD2015/TeamMalee/blob/master/images/11003947_872895459442341_402441368_n.jpg ]]
 
 ###Assumptions and dependencies
 Voter has a mobile device that can connect to the local network.
