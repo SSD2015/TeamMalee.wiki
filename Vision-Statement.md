@@ -55,16 +55,10 @@ The purpose of this document is to collect, analyze, and define high-level needs
 ###Stakeholder summary
 | Name | Description | Responsibilities |
 | ---------- |:-------:| :--------------:| 
-| Organizer | Teachers and staffs in Exceed camp |  | 
-| Participant | Student in Exceed camp  |  | 
-| Visitor | Guest in Exceed camp | | 
+| Organizer | Teachers and staffs in Exceed camp | organize entire application | 
+| Participant | Student in Exceed camp  | do a camp project then rate score and vote it. |
+| Visitor | Guest who join in Exceed camp | Look around and give a vote | 
 
-###User summary
-| Name | Description | Stakeholder |
-| ---------- |:-------:| :--------------:| 
-| Professor | Teacher who join Exceed camp |  | 
-| Admin | Staff in Exceed camp  |  | 
-| Camper | Participants in Exceed camp | | 
 
 
 ##Product Overview
