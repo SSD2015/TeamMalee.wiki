@@ -1,1 +1,1 @@
-[[ https://github.com/SSD2015/TeamMalee/blob/master/images/domain model.jpg ]]
+[[ https://github.com/SSD2015/TeamMalee/blob/master/images/domain%20model.jpg ]]
