@@ -59,6 +59,8 @@ The purpose of this document is to collect, analyze, and define high-level needs
 | Participant | Student in Exceed camp  | do a camp project then rate score and vote it. |
 | Visitor | Guest who join in Exceed camp | Look around and give a vote | 
 
+###User environment
+Number of voter is around 150 people. There is a countdown time (period time) in our application, so voter have to vote in time limit. To give a score, voter will use our web application in their mobile devices by connect through local internet. Moreover, voter will know project description and location of each group. Before voting, voter can also leave a comment.
 
 
 ##Product Overview
