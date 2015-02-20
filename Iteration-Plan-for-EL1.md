@@ -11,18 +11,17 @@ You can have more than one, and one milestone can specify more than one thing to
 
 | Objective/Feature/Task | Priority (1=very high, 5=low) |
 |------------------------|:-----------------------------:|
-| Install Vaadin framework | 1 |
 | Learn how to use Vaadin framework | 1 |
+| Install Vaadin framework | 1 |
 | Make a decision which database to use | 1 |
 | Connect framework with database | 1 |
 | Create temporary webpage for testing a vote  | 1 |
-| Create score button to select score | 1 |
-| Create text box to leave a comment | 1 |
-| Create submit button | 1 |
-| Voting result is stored in database | 1 |
-| Verify code before vote | 1 |
-| Confirm voting result to end process | 1 |
-
+| Create button to select score | 2 |
+| Create text box to leave a comment | 3 |
+| Create submit button | 2 |
+| Voting result is stored in database | 2 |
+| Verify code before vote | 4 |
+| Confirm voting result to end process | 4 |
 ## Unplanned Work
 
 _If you discover major unplanned work during the iteration, add it to your issue tracker and also add it here.
