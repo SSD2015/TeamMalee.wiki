@@ -17,12 +17,12 @@ In this iteration, we will design the core architecture, deploy the website to a
 | Make a decision which database to use | 1 |
 | Connect framework with database | 1 |
 | Create temporary webpage for testing a vote  | 1 |
-| Create button to select score | 2 |
+| Create a UI to accept rated score | 2 |
 | Create text box to leave a comment | 3 |
 | Create submit button | 2 |
-| Voting result is stored in database | 2 |
-| Verify code before vote | 4 |
-| Confirm voting result to end process | 4 |
-| Voting history can be rewrite | 5 |
+| Stored voting result in database | 2 |
+| Create code verification part | 4 |
+| Before end voting process, make a confirmation pop up| 4 |
+| Make a voting history can be rewrite | 5 |
 
 ## Unplanned Work
