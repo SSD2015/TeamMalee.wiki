@@ -9,19 +9,19 @@ You can have more than one, and one milestone can specify more than one thing to
 
 ## Iteration Objective(s)
 
-_List the objectives you want to accomplish and major tasks needed to meet the objectives.
-During iteration planning and your team meetings you will find additional tasks and more detailed tasks.
-Add the major tasks here.
-All tasks should be created as "Issues" in the online issue tracking system.
-Don't need to write detailed tasks here._
-
-_You can write objectives as a list instead of table._
-
-
 | Objective/Feature/Task | Priority (1=very high, 5=low) |
 |------------------------|:-----------------------------:|
-| Detailed design of sale component | 1 |
-| Implement UC1:  Perform Sale, Basic flow and Alternative | 1 |
+| Install Vaadin framework | 1 |
+| Learn how to use Vaadin framework | 1 |
+| Make a decision which database to use | 1 |
+| Connect framework with database | 1 |
+| Create temporary webpage for testing a vote  | 1 |
+| Create score button to select score | 1 |
+| Create text box to leave a comment | 1 |
+| Create submit button | 1 |
+| Voting result is stored in database | 1 |
+| Verify code before vote | 1 |
+| Confirm voting result to end process | 1 |
 
 ## Unplanned Work
 
