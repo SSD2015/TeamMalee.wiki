@@ -1,3 +1,5 @@
+In this iteration, we will design the core architecture, deploy the website to a test server, , done most of  UC1 “Vote” and do some part of UC2 “Change voting score”
+
 ## Milestone(s)
 
 _A Milestone is something that is verifiable and shows definite progress toward completing the project.
