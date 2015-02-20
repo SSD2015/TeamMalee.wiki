@@ -22,6 +22,8 @@ You can have more than one, and one milestone can specify more than one thing to
 | Voting result is stored in database | 2 |
 | Verify code before vote | 4 |
 | Confirm voting result to end process | 4 |
+| Voting history can be rewrite | 5 |
+
 ## Unplanned Work
 
 _If you discover major unplanned work during the iteration, add it to your issue tracker and also add it here.
