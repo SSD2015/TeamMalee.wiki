@@ -5,7 +5,7 @@ In this iteration, we will design the core architecture, deploy the website to a
 | Milestone | Description, Evaluation Criteria, Work Products |
 |-----------|-----------------------------------------|
 |  vote     | Any user can vote through the web interface. The voting result is stored in database. |
-|  online     | Application is deployed on servar, so user are able to vote online. |
+|  online     | Application is deployed on server, so user are able to vote online. |
 
 
 ## Iteration Objective(s)
