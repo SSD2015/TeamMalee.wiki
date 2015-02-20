@@ -2,12 +2,11 @@ In this iteration, we will design the core architecture, deploy the website to a
 
 ## Milestone(s)
 
-_A Milestone is something that is verifiable and shows definite progress toward completing the project.
-You can have more than one, and one milestone can specify more than one thing to accomplish._
-
 | Milestone | Description, Evaluation Criteria, Work Products |
 |-----------|-----------------------------------------|
-|  name     | description, the criteria that verify this milestone is done, and the work products related to it |
+|  vote     | Any user can vote through the web interface. The voting result is stored in database. |
+|  online     | Application is deployed on servar, so user are able to vote online. |
+
 
 ## Iteration Objective(s)
 
