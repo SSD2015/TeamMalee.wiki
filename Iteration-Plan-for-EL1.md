@@ -27,6 +27,3 @@ You can have more than one, and one milestone can specify more than one thing to
 | Voting history can be rewrite | 5 |
 
 ## Unplanned Work
-
-_If you discover major unplanned work during the iteration, add it to your issue tracker and also add it here.
-For small unplanned tasks, just record in issue tracker._
