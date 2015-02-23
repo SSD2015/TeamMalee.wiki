@@ -19,7 +19,7 @@ In this iteration, we will design the core architecture, deploy the website to a
 | Create temporary webpage for testing a vote  | 1 |
 | Create a UI to accept rated score | 2 |
 | Create text box to leave a comment | 3 |
-| Create submit button | 2 |
+| Create button to submit both score and comment | 2 |
 | Stored voting result in database | 2 |
 | Create code verification part | 4 |
 | Before end voting process, make a confirmation pop up| 4 |
