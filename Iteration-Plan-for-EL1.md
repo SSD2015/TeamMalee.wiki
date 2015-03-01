@@ -12,8 +12,7 @@ In this iteration, we will design the core architecture, deploy the website to a
 
 | Objective/Feature/Task | Priority (1=very high, 5=low) |
 |------------------------|:-----------------------------:|
-| Learn how to use Vaadin framework | 1 |
-| Install Vaadin framework | 1 |
+| Install and learn how to create new web page in Play framework| 1 |
 | Make a decision which database to use | 1 |
 | Connect framework with database | 1 |
 | Create temporary webpage for testing a vote  | 1 |
