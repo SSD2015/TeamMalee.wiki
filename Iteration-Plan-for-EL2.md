@@ -4,22 +4,23 @@ In this iteration, we will design the core architecture, deploy the website to a
 
 | Milestone | Description, Evaluation Criteria, Work Products |
 |-----------|-----------------------------------------|
-|  Login    |  |
-|  online     | Application is deployed on server, so user are able to vote online. |
+|  Login    | User can login and logout application.  |
+|  Project Page | Project description is shown. Only project manager is  allowed to edit group description. User can give score for each group from group's page. |
+|  Main page | Main page show scheme and name of all projects. Name of each project is linked to its project page.  |
 
 
 ## Iteration Objective(s)
 
 | Objective/Feature/Task | Priority (1=very high, 5=low) |
 |------------------------|:-----------------------------:|
-| Install and learn how to create new web page in Play framework| 1 |
-| Make a decision which database to use | 1 |
-| Connect framework with database | 1 |
-| Create temporary webpage for testing a vote  | 1 |
-| Create a UI to accept rated score | 2 |
-| Create text box to leave a comment | 3 |
-| Create button to submit both score and comment | 2 |
-| Stored voting result in database | 2 |
-| Make a voting history can be rewrite | 4 |
+| Voter can vote in multi group| 2 |
+| Show score of all group in admin page | 3 |
+| Header of each page show user information | 5 |
+| Show voting result of each ID | 3 |
+| User can log in application | 2 |
+| User can log out application and all data will not lost | 4 |
+| Create a dummy project | 1 |
+| Add a installation document | 3 |
+| Organize pages and buttons, make it less complicated | 4 |
 
 ## Unplanned Work
