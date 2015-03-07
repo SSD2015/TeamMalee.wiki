@@ -20,7 +20,7 @@ In this iteration, we will design the core architecture, deploy the website to a
 | User can log in application | 2 |
 | User can log out application and all data will not lost | 4 |
 | Create a dummy project | 1 |
-| Add a installation document | 3 |
+| Add an installation document | 3 |
 | Organize pages and buttons, make it less complicated | 4 |
 
 ## Unplanned Work
