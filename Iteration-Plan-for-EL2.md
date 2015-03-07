@@ -14,7 +14,7 @@ In this iteration, we will design the core architecture, deploy the website to a
 | Objective/Feature/Task | Priority (1=very high, 5=low) |
 |------------------------|:-----------------------------:|
 | Voter can vote in multi group| 2 |
-| Show score of all group in admin page | 3 |
+| Show score of all group | 3 |
 | Header of each page show user information | 5 |
 | Show voting result of each ID | 3 |
 | User can log in application | 2 |
