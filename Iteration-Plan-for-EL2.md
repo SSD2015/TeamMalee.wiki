@@ -6,7 +6,7 @@ In this iteration, we will design the core architecture, deploy the website to a
 |-----------|-----------------------------------------|
 |  Login    | User can login and logout application.  |
 |  Project Page | Project description is shown. Only project manager is  allowed to edit group description. User can give score for each group from group's page. |
-|  Main page | Main page show scheme and name of all projects. Name of each project is linked to its project page.  |
+|  Main Page | Main page show scheme and name of all projects. Name of each project is linked to its project page.  |
 
 
 ## Iteration Objective(s)
