@@ -24,3 +24,6 @@ In this iteration, we will design the core architecture, deploy the website to a
 | Organize pages and buttons, make it less complicated | 4 |
 
 ## Unplanned Work
+- Make new page for add new project.
+- Change UI of login, index and project description page.
+- Make new page for register new user.
